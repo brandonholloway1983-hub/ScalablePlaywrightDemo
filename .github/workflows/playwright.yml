@@ -15,7 +15,7 @@ jobs:
   # Keeps CI fast and avoids wasting minutes on a broken app
   smoke:
     name: Smoke Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -49,7 +49,7 @@ jobs:
   # Full suite with AI failure analysis on failures
   regression:
     name: Regression Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: smoke
     steps:
       - uses: actions/checkout@v4
